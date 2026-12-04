@@ -1,0 +1,50 @@
+.header { background: var(--header-bg); }
+.primary:hover { background: var(--lime-hover); }
+.secondary, .gallery-more summary { border-color: var(--line-strong); }
+.secondary:hover, .gallery-more summary:hover { border-color: var(--lime); }
+
+.volume {
+  border-color: var(--line-strong);
+  background: radial-gradient(ellipse at 84% 93%, var(--glow-strong), transparent 65%), var(--panel);
+}
+.volume::before {
+  background: linear-gradient(var(--glow-strong) 1px, transparent 1px), linear-gradient(90deg, var(--glow-strong) 1px, transparent 1px);
+  background-size: 2rem 2rem;
+}
+.volume::after {
+  border-color: var(--accent-line);
+  box-shadow: 0 0 0 1.8rem var(--glow), 0 0 0 3.65rem var(--glow);
+}
+.offer-badge, .step-number { border-color: var(--accent-line); }
+.hero { padding-bottom: clamp(2.25rem, 5.5vw, 4.5rem); }
+.hero h1 { font-size: clamp(2.55rem, 5.9vw, 5.55rem); letter-spacing: -.062em; }
+.video-price-preview { margin-top: .85rem; color: var(--muted); }
+.video-price-preview strong { color: var(--lime); }
+.section { padding-block: clamp(2.8rem, 6.4vw, 5.65rem); }
+.scope-row.scope-disclosure { display: block; padding-block: .75rem; }
+.scope-disclosure > summary { min-height: 2rem; font-size: clamp(1.02rem, 1.5vw, 1.18rem); }
+.scope-disclosure > ul { max-width: 54rem; margin-top: .7rem; padding-bottom: .4rem; }
+.process-grid { align-items: start; }
+.process-step { gap: .65rem; }
+.process-step > details { width: 100%; }
+.process-step summary { justify-content: flex-start; }
+.process-step summary::after { margin-inline-start: auto; }
+.process-step .step-number { flex-shrink: 0; }
+.process-step details > p { margin-top: .65rem; }
+.process-step .step-result { font-size: .92rem; color: var(--muted); font-weight: 650; }
+.process, .pricing { background: var(--surface); }
+.process-step, .photo, .price-card, .price-breakdown, .contact-links { background: var(--panel); }
+.photo-frame { background: var(--raised); }
+.price-card {
+  border: 1px solid var(--line-strong);
+  color: var(--text);
+  background: radial-gradient(ellipse at right top, var(--glow-strong), transparent 75%), var(--panel);
+}
+.price-card .meta, .price-amount, .effective strong { color: var(--lime); }
+.effective { border-top-color: var(--line-strong); }
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .is-tilted { border-color: var(--accent-line); box-shadow: 0 18px 34px -19px var(--shadow), 0 0 22px var(--glow-strong); }
+  .metric:hover { background: var(--panel); }
+  .scope-row:hover { background: linear-gradient(90deg, var(--glow-strong), transparent); }
+}

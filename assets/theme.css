@@ -1,0 +1,39 @@
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("InterVariable.woff2") format("woff2");
+}
+
+:root {
+  color-scheme: dark;
+  --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+  --bg: #141716;
+  --surface: #1b1f1e;
+  --panel: #222725;
+  --raised: #2b312e;
+  --text: #f2f3ec;
+  --muted: #b9c1ba;
+  --line: #3b443f;
+  --line-strong: #667269;
+  --lime: #d7f477;
+  --accent: var(--lime);
+  --ink: #1b2212;
+  --lime-hover: #ebffa7;
+  --accent-line: #778851;
+  --glow: #d7f4770b;
+  --glow-strong: #d7f47724;
+  --header-bg: #141716f4;
+  --shadow: #0006;
+}
+
+body { font-family: var(--font-sans); }
+
+.brand-light { color: var(--lime); font-weight: 650; }
+
+.disclosure > summary { display: flex; align-items: center; justify-content: space-between; gap: .75rem; cursor: pointer; color: var(--text); font-weight: 740; line-height: 1.35; list-style: none; }
+.disclosure > summary::-webkit-details-marker { display: none; }
+.disclosure > summary::after { content: "+"; flex: 0 0 auto; color: var(--lime); font-size: 1.2rem; font-weight: 550; }
+.disclosure[open] > summary::after { content: "−"; }
+.disclosure > summary:hover { color: var(--lime); }

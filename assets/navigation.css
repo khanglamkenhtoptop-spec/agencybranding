@@ -69,4 +69,3 @@ nav.nav-minimal a:is(:hover, :focus-visible, [aria-current], [data-current])::af
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
   .nav-minimal a:hover { translate: 0 -2px; }
 }
-
